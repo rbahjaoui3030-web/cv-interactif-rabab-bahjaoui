@@ -1,0 +1,79 @@
+:root {
+  --bg: #f8f9fa;
+  --card: #ffffff;
+  --muted: #6c757d;
+  --accent: #0d6efd;
+}
+
+body {
+  background: var(--bg);
+  font-family: Inter, sans-serif;
+  padding: 2rem;
+}
+
+.photo {
+    width: 150px;      /* taille de l'image */
+    height: 150px;     /* même valeur pour garder un cercle */
+    border-radius: 50%;
+    object-fit: cover; /* pour ajuster l'image dans le cercle */
+}
+
+
+
+.cv-card {
+  background: var(--card);
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.name {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: .3rem;
+  margin-top: 1rem;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 10px;
+}
+
+.pointer { cursor: pointer; }
+
+/* DARK MODE */
+.dark {
+  --bg: #0f1720;
+  --card: #121b2a;
+  color: #e6eef9;
+}
+body.dark {
+
+    background-color: #121212;
+    color: white !important;
+}
+.mode-btn {
+    position: fixed;
+    top:30px ;
+    right: 200px;   
+    z-index: 9999;
+}
+
+
+.dark .cv-card {
+  box-shadow: 0 5px 25px rgb(250, 249, 249);
+}
+
+.dark a { color: #7ab8ff; }
